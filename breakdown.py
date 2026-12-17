@@ -24,7 +24,7 @@ def download(url, folder):
             shutil.copyfileobj(r, f)
         return target, {"source": "direct-media"}
     import yt_dlp
-    opts = {"outtmpl": str(folder / "video.%(ext)s"), "quiet": True, "no_warnings": True,
+    opts = {"outtmpl": str(folder / "video.%(ext)s"), "quiet": True, "no_warnings": True, "noprogress": True,
             "format": "best[height<=720]/bv*[height<=720]+ba/best", "noplaylist": True}
     try:  # some sites serve video and audio separately; merging needs ffmpeg
         import imageio_ffmpeg
