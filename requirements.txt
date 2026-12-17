@@ -1,0 +1,5 @@
+av
+Pillow
+faster-whisper
+yt-dlp
+imageio-ffmpeg
