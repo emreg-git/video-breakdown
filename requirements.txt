@@ -1,5 +1,7 @@
 av
-Pillow
+numpy
+Pillow>=10.1
 faster-whisper
 yt-dlp
 imageio-ffmpeg
+sherpa-onnx==2.0.4
